@@ -1,0 +1,13 @@
+# The web app builds from apps/web; nothing else (and no local env files) is uploaded.
+/apps/api
+/e2e
+/supabase
+/test-results
+/playwright-report
+/*.txt
+**/.env
+**/.env.*
+!**/.env.example
+**/node_modules
+**/.next
+**/.next-build

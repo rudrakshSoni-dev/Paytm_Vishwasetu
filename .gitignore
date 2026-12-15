@@ -36,3 +36,4 @@ supabase/.branches/
 # local secrets
 api-key.txt
 *.key.txt
+.vercel
