@@ -1,0 +1,579 @@
+{
+  "brand": {
+    "tagline": "Your world. One financial journey.",
+    "team": "Built by Team SETUX",
+    "category": "AI-powered global financial companion"
+  },
+  "nav": {
+    "students": "Students",
+    "nri": "NRIs",
+    "intelligence": "Intelligence",
+    "forex": "Forex",
+    "trust": "Trust",
+    "signIn": "Sign in",
+    "begin": "Begin your journey",
+    "openApp": "Open workspace",
+    "language": "भाषा"
+  },
+  "common": {
+    "simulated": "Simulated",
+    "simulatedRate": "Simulated rate",
+    "perUnit": "₹ per {currency}",
+    "change30d": "30-day change",
+    "loading": "Loading…",
+    "back": "Back",
+    "continue": "Continue",
+    "save": "Save",
+    "cancel": "Cancel",
+    "close": "Close",
+    "learnMore": "Learn more",
+    "yes": "Yes",
+    "no": "No"
+  },
+  "hero": {
+    "eyebrow": "Cross-border financial intelligence",
+    "titleA": "Your world.",
+    "titleB": "One financial",
+    "titleC": "journey.",
+    "body": "For Indians studying, working and living abroad. VishwaSetu maps every obligation across India and your new home, plans it with audited AI, and prepares each payment before you commit.",
+    "ctaStudent": "I'm studying abroad",
+    "ctaNri": "I live and work abroad",
+    "explore": "Tap a city to explore its corridor",
+    "scroll": "Scroll to follow the journey"
+  },
+  "corridor": {
+    "title": "India → {city}",
+    "rate": "Rate today",
+    "student": "Typical for students",
+    "nri": "Typical for NRIs",
+    "rules": "Rules that apply",
+    "costOf": "Cost of sending {amount}",
+    "openInApp": "Plan this corridor"
+  },
+  "journeys": {
+    "kicker": "Chapter 01 — Two journeys",
+    "title": "Two lives abroad. Two very different ledgers.",
+    "studentTag": "The student",
+    "studentName": "Ananya, MSc Finance · London",
+    "studentBody": "Tuition in two instalments, rent in pounds, an education loan EMI ticking in rupees back home, and a 20-hour cap on part-time work. Her runway is a function of the GBP/INR rate.",
+    "studentPoints": [
+      "£28,500 tuition across two terms",
+      "₹38,400 monthly education-loan EMI",
+      "£1,150 rent, due on the 1st",
+      "TCS and LRS limits on every family remittance"
+    ],
+    "nriTag": "The NRI",
+    "nriName": "Rahul, Software Engineer · Dubai",
+    "nriBody": "Monthly support for his parents in Jaipur, a home-loan EMI, SIPs that must flow through the right account, and a residency-day count that decides how India taxes him.",
+    "nriPoints": [
+      "₹60,000 to family every month",
+      "₹52,000 home-loan EMI from NRO",
+      "NRE vs NRO routing for every inflow",
+      "Residency days tracked against the 182-day rule"
+    ]
+  },
+  "intelligence": {
+    "kicker": "Chapter 02 — Intelligence",
+    "title": "Seven agents. One audited answer.",
+    "body": "Ask a real question. An orchestrator routes it to specialist agents that call deterministic tools. Rates come from the data, rules come from cited sources, and every step is logged.",
+    "query": "Can I pay my January tuition without breaking my runway?",
+    "agents": {
+      "orchestrator": "Orchestrator",
+      "profile": "Profile",
+      "document": "Document",
+      "planning": "Planning",
+      "forex": "Forex",
+      "compliance": "Compliance",
+      "action": "Action"
+    },
+    "agentNotes": {
+      "orchestrator": "Routes to Profile, Planning, Forex, Compliance",
+      "profile": "Loads 6 obligations · 2 income sources",
+      "document": "Tuition invoice verified · 0.97 confidence",
+      "planning": "Runway 7.4 months after payment",
+      "forex": "GBP/INR scenario band computed",
+      "compliance": "Education TCS rule cited · IN-TCS-LRS",
+      "action": "Draft payment + reminder awaiting your approval"
+    },
+    "guarantees": [
+      "No invented rates",
+      "No invented rules",
+      "Every number traceable",
+      "You approve every action"
+    ]
+  },
+  "forex": {
+    "kicker": "Chapter 03 — Know your rate",
+    "title": "See what a currency move does to your plan.",
+    "body": "Move the slider. VishwaSetu recomputes the rupee cost of your obligation under a currency shock and shows the range of outcomes over the next 90 days.",
+    "amount": "Obligation",
+    "shock": "Currency shock",
+    "today": "Cost today",
+    "shocked": "Cost after shock",
+    "difference": "Difference",
+    "band": "90-day range (5th–95th percentile)",
+    "disclaimer": "Simulated rates generated for this prototype. Not market data or investment advice."
+  },
+  "trust": {
+    "kicker": "Chapter 04 — Trust",
+    "title": "What VishwaSetu will never do.",
+    "items": [
+      {
+        "title": "Move your money",
+        "body": "Payments are prepared and simulated here. Real transfers would run only through authorised banks and regulated partners, with your explicit consent."
+      },
+      {
+        "title": "Invent a rate",
+        "body": "Every exchange rate comes from a dataset and carries a label. In this prototype, all rates are synthetic and marked Simulated."
+      },
+      {
+        "title": "Guess a regulation",
+        "body": "Compliance answers cite a rule from our curated register with its official source. If a rule isn't on record, we tell you to check with your bank."
+      },
+      {
+        "title": "Act without you",
+        "body": "Agents propose; you approve. Every reminder, draft payment and document change waits for your confirmation and is written to an audit log."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Start where your journey is.",
+    "student": "Studying abroad",
+    "studentBody": "Tuition, rent, loans and family support, planned in both currencies.",
+    "nri": "Working abroad",
+    "nriBody": "Family remittances, NRE/NRO, EMIs and residency, in one place."
+  },
+  "footer": {
+    "disclaimer": "VishwaSetu is a hackathon prototype by Team SETUX. It does not execute real international transfers. Exchange rates and payment workflows shown are simulated. Regulatory summaries are for information only; confirm with your authorised dealer bank.",
+    "rights": "Prototype concept for Paytm"
+  },
+  "auth": {
+    "signInTitle": "Welcome back.",
+    "signInBody": "Pick up your journey where you left it.",
+    "signUpTitle": "Begin your journey.",
+    "signUpBody": "One account for every obligation across India and abroad.",
+    "fullName": "Full name",
+    "email": "Email",
+    "password": "Password",
+    "passwordHint": "At least 8 characters",
+    "signIn": "Sign in",
+    "signUp": "Create account",
+    "magicLink": "Email me a sign-in link",
+    "magicSent": "Check your inbox. We sent a sign-in link to {email}.",
+    "or": "or",
+    "noAccount": "New to VishwaSetu?",
+    "haveAccount": "Already have an account?",
+    "createOne": "Create one",
+    "signInInstead": "Sign in",
+    "segmentStudent": "Studying abroad",
+    "segmentNri": "Working abroad",
+    "iAm": "I am",
+    "consent": "I understand VishwaSetu is a prototype: rates are simulated and no real money moves.",
+    "sideQuote": "The bridge between where you are and where you come from.",
+    "errors": {
+      "generic": "Something went wrong. Please try again.",
+      "invalid": "Email or password is incorrect.",
+      "consent": "Please acknowledge the prototype notice to continue."
+    }
+  },
+  "onboarding": {
+    "stepOf": "Step {n} of {total}",
+    "saving": "Saving…",
+    "saved": "Saved",
+    "finish": "See my plan",
+    "skip": "Skip for now",
+    "steps": {
+      "destination": "Destination",
+      "residence": "Residence",
+      "studies": "Studies",
+      "work": "Work & accounts",
+      "funding": "Funding & savings",
+      "savings": "Savings",
+      "obligations": "Obligations",
+      "income": "Income",
+      "review": "Review"
+    },
+    "destination": {
+      "title": "Where is your journey taking you?",
+      "titleNri": "Where do you live and work?",
+      "city": "City",
+      "homeCity": "Home city in India"
+    },
+    "studies": {
+      "title": "Tell us about your course.",
+      "institution": "University or institution",
+      "course": "Course",
+      "start": "Course start",
+      "end": "Course end"
+    },
+    "work": {
+      "title": "Your work and Indian accounts.",
+      "employer": "Employer",
+      "visa": "Visa or residency status",
+      "nre": "I hold an NRE account",
+      "nro": "I hold an NRO account",
+      "days": "Days spent in India this financial year",
+      "daysHint": "Used for the residency check"
+    },
+    "funding": {
+      "title": "How is your education funded?",
+      "sources": "Funding sources",
+      "loan": "Education loan",
+      "family": "Family",
+      "scholarship": "Scholarship",
+      "savings": "Personal savings",
+      "partTime": "Part-time work",
+      "balance": "Savings available today",
+      "currency": "Held in",
+      "lrs": "Already remitted under LRS this financial year (USD)",
+      "lrsHint": "Optional: used for limit and TCS checks"
+    },
+    "savingsStep": {
+      "title": "What cushion do you have?"
+    },
+    "obligations": {
+      "title": "Your obligations, in both currencies.",
+      "body": "We pre-filled what people on your path usually carry. Adjust the amounts, remove what doesn't apply, or add your own.",
+      "add": "Add obligation",
+      "remove": "Remove",
+      "label": "Label",
+      "amount": "Amount",
+      "frequency": "Frequency",
+      "nextDue": "Next due",
+      "direction": "Flow",
+      "empty": "No obligations yet."
+    },
+    "income": {
+      "title": "Money coming in.",
+      "body": "Income lets us compute your monthly surplus and runway.",
+      "add": "Add income"
+    },
+    "review": {
+      "title": "Here's your starting picture.",
+      "body": "Computed deterministically from what you entered, with simulated FX rates.",
+      "monthlyIn": "Monthly income",
+      "monthlyOut": "Monthly obligations",
+      "surplus": "Monthly surplus",
+      "runway": "Runway",
+      "months": "{n} months",
+      "healthy": "Not drawing on savings",
+      "next90": "Due in the next 90 days"
+    }
+  },
+  "enums": {
+    "frequency": {
+      "one_time": "One-time",
+      "weekly": "Weekly",
+      "monthly": "Monthly",
+      "quarterly": "Quarterly",
+      "semester": "Every semester",
+      "annual": "Annual"
+    },
+    "direction": {
+      "india_to_abroad": "India → abroad",
+      "abroad_to_india": "Abroad → India",
+      "abroad_local": "Paid abroad",
+      "india_local": "Paid in India"
+    },
+    "category": {
+      "tuition": "Tuition",
+      "rent": "Rent",
+      "living": "Living costs",
+      "insurance": "Insurance",
+      "education_loan_emi": "Education-loan EMI",
+      "home_loan_emi": "Home-loan EMI",
+      "family_support": "Family support",
+      "sip": "SIP",
+      "property_tax": "Property tax",
+      "utilities": "Utilities",
+      "visa_fees": "Visa fees",
+      "other": "Other"
+    },
+    "income": {
+      "salary": "Salary",
+      "stipend": "Stipend",
+      "part_time": "Part-time work",
+      "family_support": "Support from family",
+      "scholarship": "Scholarship",
+      "rental": "Rental income",
+      "interest": "Interest",
+      "other": "Other"
+    },
+    "location": {
+      "india": "In India",
+      "abroad": "Abroad"
+    }
+  },
+  "countries": {
+    "GB": "United Kingdom",
+    "US": "United States",
+    "CA": "Canada",
+    "AE": "United Arab Emirates",
+    "AU": "Australia",
+    "DE": "Germany"
+  },
+  "app": {
+    "nav": {
+      "today": "Today",
+      "planner": "Planner",
+      "documents": "Documents",
+      "forex": "Forex",
+      "payments": "Payments",
+      "inbox": "Inbox",
+      "settings": "Settings",
+      "signOut": "Sign out"
+    },
+    "simBanner": "Prototype · simulated FX and payments",
+    "greeting": {
+      "morning": "Good morning, {name}.",
+      "afternoon": "Good afternoon, {name}.",
+      "evening": "Good evening, {name}."
+    },
+    "status": "{amount} falls due in the next 30 days across {count, plural, one {# obligation} other {# obligations}}.",
+    "statusRunway": "At this pace your savings last {months} months.",
+    "statusHealthy": "Your income covers your obligations; savings are not being drawn down.",
+    "nextUp": "Next up",
+    "nextUpBody": "What needs your attention, in order of due date.",
+    "prepare": "Prepare payment",
+    "ask": "Ask planner",
+    "dueIn": "in {days, plural, =0 {today} one {# day} other {# days}}",
+    "overdue": "overdue",
+    "nothingDue": "Nothing due in the next 90 days.",
+    "runwayTitle": "Twelve-month balance",
+    "runwayBody": "Savings plus income, minus every scheduled obligation, month by month.",
+    "projected": "Projected balance",
+    "corridorTitle": "Your corridor",
+    "corridorBody": "Money moving between India and {city} over the next 12 months.",
+    "outbound": "India → {country}",
+    "inbound": "{country} → India",
+    "exposureTitle": "Currency exposure",
+    "exposureBody": "What your foreign-currency obligations cost in rupees over 12 months.",
+    "per1": "1% move",
+    "student": {
+      "termTitle": "Next tuition instalment",
+      "termNone": "No tuition scheduled.",
+      "workTitle": "Work-hour limit",
+      "lrsTitle": "LRS headroom this year",
+      "lrsBody": "{used} of {limit} used · {rule}"
+    },
+    "nri": {
+      "residencyTitle": "Residency days in India",
+      "residencyBody": "Days spent this financial year against the stay thresholds.",
+      "residencyUnknown": "Add your days in Settings to track this.",
+      "accountsTitle": "NRE / NRO routing",
+      "nre": "NRE: foreign earnings, fully repatriable, interest tax-free in India.",
+      "nro": "NRO: Indian income (rent, dividends), taxable in India, repatriation capped.",
+      "familyTitle": "Family support"
+    },
+    "viewRule": "Source"
+  },
+  "fxPage": {
+    "kicker": "Forex intelligence",
+    "title": "Know what the rupee is doing to your plan.",
+    "body": "Simulated rates for every corridor, your exposure, and what a currency move or a timing decision would cost.",
+    "history": "Rate history",
+    "range": {
+      "90": "90 days",
+      "365": "1 year",
+      "730": "2 years"
+    },
+    "high": "High",
+    "low": "Low",
+    "change": "Change",
+    "exposure": "Your exposure",
+    "exposureBody": "Foreign-currency obligations over the next 12 months, and what a ±5% move would add or save.",
+    "noExposure": "None of your obligations are in a foreign currency.",
+    "plus5": "Rupee weakens 5%",
+    "minus5": "Rupee strengthens 5%",
+    "scenario": "Scenario",
+    "scenarioBody": "Pick an obligation, shock the rate, and see the range of outcomes if you wait.",
+    "obligation": "Obligation",
+    "custom": "Custom amount",
+    "horizon": "Horizon",
+    "days": "{n} days",
+    "replayTitle": "What waiting did in the past",
+    "replayBody": "Across the last {window} days of simulated history, waiting {horizon} days changed the rupee cost by:",
+    "worst": "Worst",
+    "median": "Median",
+    "best": "Best"
+  },
+  "payments": {
+    "kicker": "Payment preparation",
+    "title": "Prepare every transfer before you commit.",
+    "body": "VishwaSetu quotes, checks and documents a cross-border payment end to end — then simulates the hand-off.",
+    "banner": "Simulation only. No money moves. Real transfers would run through an authorised bank or regulated partner, with your explicit consent.",
+    "new": "New payment",
+    "history": "Prepared payments",
+    "empty": "Nothing prepared yet.",
+    "steps": {
+      "details": "Details",
+      "quote": "Quote",
+      "compliance": "Compliance",
+      "consent": "Consent",
+      "status": "Status"
+    },
+    "obligation": "For obligation",
+    "none": "Ad-hoc payment",
+    "amount": "Amount",
+    "direction": "Direction",
+    "purpose": "Purpose",
+    "purposes": {
+      "education": "Education (self-funded)",
+      "education_loan": "Education (loan-funded)",
+      "family_maintenance": "Family maintenance",
+      "medical": "Medical",
+      "gift": "Gift",
+      "investment": "Investment",
+      "other": "Other"
+    },
+    "getQuote": "Get quote",
+    "quoteTitle": "Itemised quote",
+    "mid": "Mid-market (simulated)",
+    "applied": "Applied rate",
+    "effective": "Effective rate",
+    "total": "Total in rupees",
+    "checkCompliance": "Run compliance checks",
+    "complianceTitle": "Compliance checklist",
+    "blocking": "Resolve the items marked “action required” before consenting.",
+    "consentTitle": "Your consent",
+    "consentText": "I consent to VishwaSetu preparing this simulated payment of {amount} ({inr}). I understand that no money will move, that rates are simulated, and that any real transfer would require an authorised bank or regulated partner and my separate approval.",
+    "hold": "Press and hold to consent",
+    "holding": "Keep holding…",
+    "submit": "Submit to simulated partner",
+    "cancel": "Cancel",
+    "statusTitle": "Simulated status",
+    "partner": "Partner",
+    "states": {
+      "draft": "Draft",
+      "quoted": "Quoted",
+      "compliance_checked": "Compliance checked",
+      "consented": "Consent recorded",
+      "simulated_submitted": "Submitted (simulated)",
+      "simulated_processing": "Processing (simulated)",
+      "simulated_settled": "Settled (simulated)",
+      "cancelled": "Cancelled"
+    },
+    "ok": "OK",
+    "warning": "Check",
+    "action_required": "Action required"
+  },
+  "docs": {
+    "kicker": "Document intelligence",
+    "title": "Drop a document. Get your obligations.",
+    "body": "Invoices, offer letters, payslips, rent agreements and loan letters are read with OCR, extracted into structured fields with their source text, and only become obligations once you confirm.",
+    "drop": "Drop a PDF or image here, or browse",
+    "limits": "PDF, PNG, JPG or WEBP · up to 10 MB",
+    "samples": "No document handy? Try a synthetic sample:",
+    "uploading": "Uploading…",
+    "library": "Your documents",
+    "empty": "No documents yet.",
+    "status": {
+      "uploaded": "Uploaded",
+      "processing": "Reading…",
+      "extracted": "Ready to review",
+      "confirmed": "Confirmed",
+      "failed": "Failed"
+    },
+    "types": {
+      "offer_letter": "Offer letter",
+      "i20_cas": "I-20 / CAS",
+      "tuition_invoice": "Tuition invoice",
+      "payslip": "Payslip",
+      "rent_agreement": "Rent agreement",
+      "loan_sanction": "Loan sanction letter",
+      "bank_statement": "Bank statement",
+      "other": "Other"
+    },
+    "ocr": "Read via {method} · {confidence}% confidence · {pages, plural, one {# page} other {# pages}}",
+    "methods": {
+      "pdf_text": "PDF text layer",
+      "tesseract": "Tesseract OCR",
+      "vision": "AI vision"
+    },
+    "fields": "Extracted fields",
+    "source": "Source",
+    "page": "p. {n}",
+    "suggested": "Suggested obligations",
+    "suggestedBody": "Edit anything before confirming. Nothing is added until you do.",
+    "confirm": "Confirm and add to my plan",
+    "confirmed": "Added to your plan.",
+    "delete": "Delete document",
+    "preview": "Preview"
+  },
+  "planner": {
+    "kicker": "AI financial planner",
+    "title": "Ask anything about your money across borders.",
+    "body": "Seven specialist agents work on your question with deterministic tools. Every number comes from a calculation, every rule from a cited source, and every action waits for you.",
+    "placeholder": "Ask about tuition, transfers, rates, limits, documents…",
+    "send": "Ask",
+    "suggestions": {
+      "student": [
+        "Can I pay my next tuition instalment without breaking my runway?",
+        "How much TCS will I pay if my family sends ₹12 lakh this year?",
+        "Should I convert my January rent now or wait?",
+        "Set reminders for everything due next month"
+      ],
+      "nri": [
+        "How much can I send home this year without tax surprises?",
+        "Am I at risk of becoming an Indian tax resident this year?",
+        "Should my rental income go to NRE or NRO?",
+        "Prepare next month's family support transfer"
+      ]
+    },
+    "run": "Agent run",
+    "idle": "Agents are idle. Ask a question to watch them work.",
+    "routed": "Routed to {agents}",
+    "verified": "Every number verified against tool output",
+    "unverified": "Answer fell back to a deterministic summary",
+    "citations": "Sources",
+    "figures": "Key figures",
+    "approvalTitle": "Proposed actions",
+    "approvalBody": "Nothing happens until you approve. Unchecked actions are discarded.",
+    "approve": "Approve selected",
+    "approved": "Done. Approved actions were created.",
+    "audit": "Audit log",
+    "history": "Previous runs",
+    "noHistory": "No runs yet.",
+    "you": "You",
+    "setu": "VishwaSetu",
+    "tokens": "{in} in · {out} out tokens"
+  },
+  "inbox": {
+    "kicker": "Reminders & alerts",
+    "title": "What needs you, before it's urgent.",
+    "body": "Due dates, currency moves, limits and residency thresholds, generated from your plan and checked every hour.",
+    "refresh": "Check now",
+    "markAll": "Mark all read",
+    "empty": "You're all caught up.",
+    "open": "Open",
+    "kinds": {
+      "obligation_due": "Due soon",
+      "fx_alert": "Currency move",
+      "compliance": "Compliance",
+      "reminder": "Reminder",
+      "document": "Document"
+    },
+    "live": "Live"
+  },
+  "settings": {
+    "kicker": "Settings & privacy",
+    "title": "Your data, your rules.",
+    "profile": "Profile",
+    "notifications": "Notifications",
+    "notifyObligations": "Upcoming obligations",
+    "notifyFx": "Currency moves",
+    "notifyDocuments": "Documents awaiting review",
+    "threshold": "Alert when my corridor moves more than",
+    "leadDays": "Remind me this many days before a due date",
+    "privacy": "Privacy",
+    "privacyBody": "Everything you enter stays scoped to your account with row-level security. Documents live in a private bucket and are only shown through short-lived signed links.",
+    "consents": "Consent history",
+    "noConsents": "No consents recorded yet.",
+    "export": "Download all my data",
+    "deleteTitle": "Delete account",
+    "deleteBody": "This permanently deletes your profile, obligations, documents, payment simulations, agent runs and notifications. It cannot be undone.",
+    "deleteConfirm": "Type DELETE to confirm",
+    "delete": "Delete my account",
+    "saved": "Saved"
+  }
+}

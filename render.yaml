@@ -1,0 +1,51 @@
+# Render Blueprint for the VishwaSetu API. Secrets are entered in the Render dashboard (sync: false).
+envVarGroups:
+  - name: vishwasetu-api-secrets
+    envVars:
+      - key: SUPABASE_URL
+        sync: false
+      - key: SUPABASE_SERVICE_ROLE_KEY
+        sync: false
+      - key: SUPABASE_JWT_SECRET
+        sync: false
+      - key: DATABASE_URL
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: CRON_SECRET
+        sync: false
+
+services:
+  - type: web
+    name: vishwasetu-api
+    runtime: docker
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: ./apps/api
+    healthCheckPath: /health
+    autoDeploy: true
+    envVars:
+      - fromGroup: vishwasetu-api-secrets
+      - key: ENVIRONMENT
+        value: production
+      - key: CORS_ORIGINS
+        sync: false
+      - key: GEMINI_MODEL_ROUTER
+        sync: false
+      - key: GEMINI_MODEL_REASONING
+        sync: false
+      - key: GEMINI_MODEL_VISION
+        sync: false
+      - key: GEMINI_MODEL_FALLBACK
+        sync: false
+
+  - type: cron
+    name: vishwasetu-reminders
+    runtime: docker
+    schedule: "0 * * * *"
+    dockerfilePath: ./apps/api/Dockerfile
+    dockerContext: ./apps/api
+    dockerCommand: python -m app.notifications.job
+    envVars:
+      - fromGroup: vishwasetu-api-secrets
+      - key: ENVIRONMENT
+        value: production

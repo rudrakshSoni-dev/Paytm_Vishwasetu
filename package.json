@@ -1,0 +1,17 @@
+{
+  "name": "paytm-vishwasetu",
+  "private": true,
+  "scripts": {
+    "dev:web": "pnpm -C apps/web dev",
+    "dev:api": "cd apps/api && uv run uvicorn app.main:app --reload --port 8100",
+    "build:web": "pnpm -C apps/web build",
+    "lint:web": "pnpm -C apps/web lint",
+    "gen:api-types": "pnpm -C apps/web gen:api-types",
+    "test:api": "cd apps/api && uv run pytest",
+    "test:e2e": "playwright test -c e2e/playwright.config.ts"
+  },
+  "packageManager": "pnpm@12.9.1",
+  "devDependencies": {
+    "@playwright/test": "^1.66.0"
+  }
+}

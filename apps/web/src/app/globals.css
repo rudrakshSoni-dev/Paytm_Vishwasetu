@@ -1,0 +1,183 @@
+@import "tailwindcss";
+
+/*
+ * VishwaSetu design tokens.
+ * Near-black + deep navy surfaces, Paytm blue as the single accent.
+ * Structure comes from hairlines and whitespace; glass is reserved for overlays on the globe.
+ */
+@theme {
+  --color-ink-950: #05070d;
+  --color-ink-900: #080c17;
+  --color-navy-900: #0a1430;
+  --color-navy-800: #0f1d44;
+  --color-navy-700: #16295c;
+  --color-line: rgb(148 170 220 / 0.12);
+  --color-line-strong: rgb(148 170 220 / 0.22);
+  --color-fg: #e8edf7;
+  --color-fg-muted: #8f9bb8;
+  --color-fg-faint: #5d6987;
+  --color-blue: #00baf2;
+  --color-blue-soft: #5fd3ff;
+  --color-blue-deep: #002e6e;
+  --color-positive: #3ddc97;
+  --color-negative: #ff7a7a;
+  --color-warning: #f5b94a;
+
+  --font-sans: var(--font-geist), var(--font-noto-deva), ui-sans-serif, system-ui, sans-serif;
+  --font-serif: var(--font-instrument), var(--font-tiro-deva), ui-serif, Georgia, serif;
+  --font-deva: var(--font-tiro-deva), var(--font-noto-deva), serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+
+  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
+  --ease-in-out-quart: cubic-bezier(0.76, 0, 0.24, 1);
+
+  --animate-pulse-ring: pulse-ring 2.4s var(--ease-out-expo) infinite;
+
+  @keyframes pulse-ring {
+    0% { transform: scale(0.6); opacity: 0.9; }
+    100% { transform: scale(2.4); opacity: 0; }
+  }
+}
+
+:root {
+  color-scheme: dark;
+  --bg: var(--color-ink-950);
+}
+
+html {
+  background: var(--bg);
+  -webkit-tap-highlight-color: transparent;
+}
+
+body {
+  background: var(--bg);
+  color: var(--color-fg);
+  font-family: var(--font-sans);
+  font-feature-settings: "ss01", "cv11";
+  text-rendering: optimizeLegibility;
+}
+
+::selection {
+  background: rgb(0 186 242 / 0.35);
+  color: #fff;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-blue);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+/* Tabular figures everywhere numbers carry meaning. */
+.num {
+  font-variant-numeric: tabular-nums;
+  font-feature-settings: "tnum";
+}
+
+/* Hindi: body text inherits extra leading for matras; display serif opens up so ascenders
+   and descenders don't collide; letter-spacing would break conjuncts, so it is removed. */
+html:lang(hi) body {
+  line-height: 1.65;
+}
+:lang(hi) .font-serif {
+  line-height: 1.22;
+}
+:lang(hi) [class*="tracking-"] {
+  letter-spacing: 0 !important;
+}
+
+/* Restrained glass: only used on overlays above the globe. */
+.glass {
+  background: linear-gradient(180deg, rgb(15 29 68 / 0.55), rgb(8 12 23 / 0.72));
+  backdrop-filter: blur(18px) saturate(140%);
+  -webkit-backdrop-filter: blur(18px) saturate(140%);
+  border: 1px solid var(--color-line-strong);
+}
+
+.hairline-t { border-top: 1px solid var(--color-line); }
+.hairline-b { border-bottom: 1px solid var(--color-line); }
+
+/* Film grain: a quiet texture that keeps large dark surfaces from banding. */
+.grain::after {
+  content: "";
+  position: fixed;
+  inset: 0;
+  pointer-events: none;
+  z-index: 60;
+  opacity: 0.045;
+  background-image: url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' width='160' height='160'><filter id='n'><feTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='2' stitchTiles='stitch'/></filter><rect width='100%' height='100%' filter='url(%23n)'/></svg>");
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.001ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.001ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+/* Range input: hairline track, Paytm-blue fill, crisp thumb. */
+.vs-range {
+  appearance: none;
+  height: 18px;
+  background: transparent;
+  cursor: pointer;
+}
+.vs-range::-webkit-slider-runnable-track {
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--color-blue) var(--pct), rgb(148 170 220 / 0.18) var(--pct));
+}
+.vs-range::-moz-range-track {
+  height: 2px;
+  border-radius: 2px;
+  background: linear-gradient(90deg, var(--color-blue) var(--pct), rgb(148 170 220 / 0.18) var(--pct));
+}
+.vs-range::-webkit-slider-thumb {
+  appearance: none;
+  margin-top: -7px;
+  width: 16px;
+  height: 16px;
+  border-radius: 999px;
+  background: #fff;
+  border: 3px solid var(--color-blue);
+  box-shadow: 0 0 0 6px rgb(0 186 242 / 0.12);
+  transition: box-shadow 0.2s;
+}
+.vs-range:active::-webkit-slider-thumb {
+  box-shadow: 0 0 0 10px rgb(0 186 242 / 0.18);
+}
+.vs-range::-moz-range-thumb {
+  width: 12px;
+  height: 12px;
+  border-radius: 999px;
+  background: #fff;
+  border: 3px solid var(--color-blue);
+}
+
+/* Markdown answers from the planner. */
+.prose-vs { font-size: 15px; line-height: 1.7; color: rgb(232 237 247 / 0.9); }
+.prose-vs p { margin: 0.6em 0; }
+.prose-vs strong { color: var(--color-fg); font-weight: 600; }
+.prose-vs ul, .prose-vs ol { margin: 0.6em 0; padding-left: 1.2em; }
+.prose-vs ul { list-style: disc; }
+.prose-vs ol { list-style: decimal; }
+.prose-vs li { margin: 0.25em 0; }
+.prose-vs li::marker { color: var(--color-blue); }
+.prose-vs h1, .prose-vs h2, .prose-vs h3 { font-family: var(--font-serif); font-size: 1.25em; margin: 1em 0 0.4em; color: var(--color-fg); }
+.prose-vs code { font-family: var(--font-mono); font-size: 0.85em; background: rgb(255 255 255 / 0.05); padding: 0.1em 0.35em; border-radius: 4px; }
+.prose-vs table { width: 100%; font-size: 13px; margin: 0.8em 0; border-collapse: collapse; }
+.prose-vs th, .prose-vs td { border-bottom: 1px solid var(--color-line); padding: 0.45em 0.5em; text-align: left; }
+.prose-vs th { color: var(--color-fg-faint); font-weight: 400; }
+.prose-vs a { color: var(--color-blue); }
+
+/* Keep browser autofill inside the dark palette. */
+input:-webkit-autofill,
+input:-webkit-autofill:hover,
+input:-webkit-autofill:focus {
+  -webkit-text-fill-color: var(--color-fg);
+  -webkit-box-shadow: 0 0 0 1000px var(--color-ink-950) inset;
+  caret-color: var(--color-fg);
+  transition: background-color 9999s ease-out;
+}

@@ -1,0 +1,38 @@
+node_modules/
+.next/
+out/
+dist/
+coverage/
+*.tsbuildinfo
+next-env.d.ts
+.vercel/
+
+# env
+.env
+.env.*
+!.env.example
+
+# python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# e2e
+e2e/test-results/
+e2e/playwright-report/
+
+.DS_Store
+
+# test & build artefacts
+test-results/
+playwright-report/
+.next-build/
+supabase/.temp/
+supabase/.branches/
+
+# local secrets
+api-key.txt
+*.key.txt
