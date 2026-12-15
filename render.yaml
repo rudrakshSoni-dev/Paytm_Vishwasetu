@@ -1,4 +1,6 @@
 # Render Blueprint for the VishwaSetu API. Secrets are entered in the Render dashboard (sync: false).
+# Free plan: the service sleeps when idle. Reminders are generated whenever a user lists their
+# inbox, so the hourly cron below is optional; uncomment it on a paid workspace.
 envVarGroups:
   - name: vishwasetu-api-secrets
     envVars:
@@ -19,6 +21,8 @@ services:
   - type: web
     name: vishwasetu-api
     runtime: docker
+    plan: free
+    region: singapore
     dockerfilePath: ./apps/api/Dockerfile
     dockerContext: ./apps/api
     healthCheckPath: /health
@@ -29,23 +33,16 @@ services:
         value: production
       - key: CORS_ORIGINS
         sync: false
-      - key: GEMINI_MODEL_ROUTER
-        sync: false
-      - key: GEMINI_MODEL_REASONING
-        sync: false
-      - key: GEMINI_MODEL_VISION
-        sync: false
-      - key: GEMINI_MODEL_FALLBACK
-        sync: false
 
-  - type: cron
-    name: vishwasetu-reminders
-    runtime: docker
-    schedule: "0 * * * *"
-    dockerfilePath: ./apps/api/Dockerfile
-    dockerContext: ./apps/api
-    dockerCommand: python -m app.notifications.job
-    envVars:
-      - fromGroup: vishwasetu-api-secrets
-      - key: ENVIRONMENT
-        value: production
+  # - type: cron
+  #   name: vishwasetu-reminders
+  #   runtime: docker
+  #   region: singapore
+  #   schedule: "0 * * * *"
+  #   dockerfilePath: ./apps/api/Dockerfile
+  #   dockerContext: ./apps/api
+  #   dockerCommand: python -m app.notifications.job
+  #   envVars:
+  #     - fromGroup: vishwasetu-api-secrets
+  #     - key: ENVIRONMENT
+  #       value: production

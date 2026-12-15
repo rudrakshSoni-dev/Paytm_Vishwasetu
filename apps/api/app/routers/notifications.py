@@ -20,6 +20,8 @@ DbDep = Annotated[AsyncSession, Depends(get_db)]
 
 @router.get("/notifications", response_model=list[NotificationOut])
 async def list_notifications(user: UserDep, db: DbDep) -> list[NotificationOut]:
+    # Idempotent (deduped per key), so reminders stay current even without the hourly cron.
+    await generate_for_user(db, user.id)
     rows = await db.scalars(
         select(Notification)
         .where(Notification.user_id == user.id)
